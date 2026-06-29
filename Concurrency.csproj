@@ -7,7 +7,7 @@
     <Version>1.0.0</Version>
     <Authors>Engineering Team</Authors>
     <Company>Example Org</Company>
-    <Description>Exemplo de concorrencia: paralelismo, sincronizacao e processamento assincrono.</Description>
+    <Description>Concurrency example: forllelism, synchronization, and asynchronous processing.</Description>
     <Copyright>Copyright (c) 2026 Example Org</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://git.example.com/csharp-example-concurrency</RepositoryUrl>
